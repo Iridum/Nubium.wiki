@@ -1,5 +1,4 @@
-# Nubium
-Is a hard platform game using Phaser framework
+Nubium is a hard platform game using Phaser framework currently in development.
 ## Controls
 * W - Jump
 * A - Move left
